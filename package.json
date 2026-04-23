@@ -16,6 +16,7 @@
     "react-dom": "19.2.4",
     "viem": "^2.48.2",
     "wagmi": "^3.6.3"
+    
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
